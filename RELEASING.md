@@ -13,6 +13,4 @@
    git push origin v0.1.0
    ```
 
-The release workflow builds the wheel and source archive, then creates a GitHub
-release with generated notes and attached distributions.
 
