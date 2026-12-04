@@ -1,5 +1,5 @@
 [project]
-name = "famous-vision-transformers"
+name = "multiscale-vision-transformers"
 version = "0.1.0"
 description = "From-scratch Vision Transformers with a unified timm-like PyTorch API"
 readme = "README.md"
